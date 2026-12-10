@@ -32,9 +32,13 @@ export default defineConfig({
 				{
 					label: 'NDI Camera',
 					items: [
-						{ label: 'Overview', slug: 'ndi-camera' },
+						{
+							label: 'Overview', slug: 'ndi-camera',
+							translations: { fr: 'Présentation', de: 'Übersicht', es: 'Descripción general', it: 'Panoramica', pt: 'Visão geral', ja: '概要', 'zh-CN': '概览' },
+						},
 						{
 							label: 'Connect your software',
+							translations: { fr: 'Connecter votre logiciel', de: 'Software verbinden', es: 'Conectar tu software', it: 'Collega il tuo software', pt: 'Conectar seu software', ja: 'ソフトウェアに接続', 'zh-CN': '连接你的软件' },
 							items: [
 								'ndi-camera/obs',
 								'ndi-camera/vmix-wirecast-tricaster',
@@ -45,6 +49,7 @@ export default defineConfig({
 						},
 						{
 							label: 'Use the app',
+							translations: { fr: "Utiliser l'app", de: 'Die App verwenden', es: 'Usar la app', it: "Usare l'app", pt: 'Usar o app', ja: 'アプリの使い方', 'zh-CN': '使用应用' },
 							items: [
 								'ndi-camera/remote-control',
 								'ndi-camera/camera-settings',

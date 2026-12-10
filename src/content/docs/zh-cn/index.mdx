@@ -1,0 +1,36 @@
+---
+title: Stream Studio 文档
+description: Stream Studio 应用使用指南。把 iPhone 变成可用于 OBS、vMix、Zoom 等软件的直播摄像机。
+template: splash
+hero:
+  tagline: 分步指南，帮您在 OBS、vMix、Zoom、Teams 等软件中用 iPhone 直播。
+  actions:
+    - text: NDI Camera 指南
+      link: /zh-cn/ndi-camera/
+      icon: right-arrow
+    - text: 连接到 OBS
+      link: /zh-cn/ndi-camera/obs/
+      icon: external
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## 产品
+
+<CardGrid>
+	<LinkCard
+		title="Stream Studio NDI Camera"
+		description="通过 NDI®、浏览器链接或 RTSP，把 iPhone 变成用于 OBS、vMix、Wirecast、Zoom、Teams 和 Meet 的无线直播摄像机。"
+		href="/zh-cn/ndi-camera/"
+	/>
+</CardGrid>
+
+## 热门指南
+
+<CardGrid>
+	<LinkCard title="在 OBS 中使用 iPhone" href="/zh-cn/ndi-camera/obs/" />
+	<LinkCard title="在 Zoom、Teams 或 Meet 中使用 iPhone" href="/zh-cn/ndi-camera/zoom-teams-meet/" />
+	<LinkCard title="用其他设备控制摄像机" href="/zh-cn/ndi-camera/remote-control/" />
+	<LinkCard title="故障排除" href="/zh-cn/ndi-camera/troubleshooting/" />
+</CardGrid>

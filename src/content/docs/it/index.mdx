@@ -1,0 +1,36 @@
+---
+title: Stream Studio Docs
+description: Guide per le app Stream Studio. Trasforma il tuo iPhone in una videocamera live per OBS, vMix, Zoom e altro.
+template: splash
+hero:
+  tagline: Guide passo passo per portare il tuo iPhone in diretta su OBS, vMix, Zoom, Teams e altro.
+  actions:
+    - text: Guida di NDI Camera
+      link: /it/ndi-camera/
+      icon: right-arrow
+    - text: Collega a OBS
+      link: /it/ndi-camera/obs/
+      icon: external
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Prodotti
+
+<CardGrid>
+	<LinkCard
+		title="Stream Studio NDI Camera"
+		description="Trasforma il tuo iPhone in una videocamera live wireless per OBS, vMix, Wirecast, Zoom, Teams e Meet, tramite NDI®, un link per browser o RTSP."
+		href="/it/ndi-camera/"
+	/>
+</CardGrid>
+
+## Guide più lette
+
+<CardGrid>
+	<LinkCard title="Usa il tuo iPhone in OBS" href="/it/ndi-camera/obs/" />
+	<LinkCard title="Usa il tuo iPhone in Zoom, Teams o Meet" href="/it/ndi-camera/zoom-teams-meet/" />
+	<LinkCard title="Controlla la videocamera da un altro dispositivo" href="/it/ndi-camera/remote-control/" />
+	<LinkCard title="Risoluzione dei problemi" href="/it/ndi-camera/troubleshooting/" />
+</CardGrid>

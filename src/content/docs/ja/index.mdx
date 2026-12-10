@@ -1,0 +1,36 @@
+---
+title: Stream Studio ドキュメント
+description: Stream Studio アプリのガイドです。iPhone を OBS、vMix、Zoom などで使えるライブカメラにします。
+template: splash
+hero:
+  tagline: OBS、vMix、Zoom、Teams などで iPhone をライブカメラとして使うための手順ガイドです。
+  actions:
+    - text: NDI Camera ガイド
+      link: /ja/ndi-camera/
+      icon: right-arrow
+    - text: OBS に接続する
+      link: /ja/ndi-camera/obs/
+      icon: external
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## 製品
+
+<CardGrid>
+	<LinkCard
+		title="Stream Studio NDI Camera"
+		description="iPhone を OBS、vMix、Wirecast、Zoom、Teams、Meet 用のワイヤレスライブカメラにします。NDI®、ブラウザリンク、RTSP に対応。"
+		href="/ja/ndi-camera/"
+	/>
+</CardGrid>
+
+## よく読まれているガイド
+
+<CardGrid>
+	<LinkCard title="OBS で iPhone を使う" href="/ja/ndi-camera/obs/" />
+	<LinkCard title="Zoom、Teams、Meet で iPhone を使う" href="/ja/ndi-camera/zoom-teams-meet/" />
+	<LinkCard title="別のデバイスからカメラを操作する" href="/ja/ndi-camera/remote-control/" />
+	<LinkCard title="トラブルシューティング" href="/ja/ndi-camera/troubleshooting/" />
+</CardGrid>
