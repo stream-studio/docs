@@ -14,7 +14,7 @@ export default defineConfig({
 		starlight({
 			title: 'Stream Studio Docs',
 			description:
-				'Documentation for Stream Studio apps: turn your iPhone into a live camera for OBS, vMix, Zoom and more.',
+				'Documentation for Stream Studio apps: turn your iPhone into a live camera, or share your phone screen to OBS, vMix, Zoom and more.',
 			plugins: [starlightLinksValidator()],
 			// English is written first; other locales fall back to English until translated.
 			defaultLocale: 'en',
@@ -62,6 +62,27 @@ export default defineConfig({
 						},
 						'ndi-camera/troubleshooting',
 						'ndi-camera/pro',
+					],
+				},
+				{
+					label: 'NDI ScreenShare',
+					items: [
+						{
+							label: 'Overview', slug: 'ndi-screenshare',
+							translations: { fr: 'Présentation', de: 'Übersicht', es: 'Descripción general', it: 'Panoramica', pt: 'Visão geral', ja: '概要', 'zh-CN': '概览' },
+						},
+						'ndi-screenshare/sources',
+						{
+							label: 'Connect your software',
+							translations: { fr: 'Connecter votre logiciel', de: 'Software verbinden', es: 'Conectar tu software', it: 'Collega il tuo software', pt: 'Conectar seu software', ja: 'ソフトウェアに接続', 'zh-CN': '连接你的软件' },
+							items: [
+								'ndi-screenshare/obs',
+								'ndi-screenshare/vmix-wirecast',
+								'ndi-screenshare/web-viewer',
+							],
+						},
+						'ndi-screenshare/troubleshooting',
+						'ndi-screenshare/pro',
 					],
 				},
 				// Future products get their own group here, for example:
