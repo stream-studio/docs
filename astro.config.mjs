@@ -85,6 +85,19 @@ export default defineConfig({
 						'ndi-screenshare/pro',
 					],
 				},
+				{
+					label: 'RemoteDesk',
+					items: [
+						{
+							label: 'Overview', slug: 'remotedesk',
+							translations: { fr: 'Présentation', de: 'Übersicht', es: 'Descripción general', it: 'Panoramica', pt: 'Visão geral', ja: '概要', 'zh-CN': '概览' },
+						},
+						{
+							label: 'Privacy', slug: 'remotedesk/privacy',
+							translations: { fr: 'Confidentialité', de: 'Datenschutz', es: 'Privacidad', it: 'Privacy', pt: 'Privacidade', ja: 'プライバシー', 'zh-CN': '隐私' },
+						},
+					],
+				},
 				// Future products get their own group here, for example:
 				// { label: 'Media Server', items: [{ autogenerate: { directory: 'media-server' } }] },
 			],
