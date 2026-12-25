@@ -85,6 +85,16 @@ export default defineConfig({
 						'ndi-screenshare/pro',
 					],
 				},
+				{
+					label: 'Rusty Baron',
+					translations: { fr: 'Baron Rouille' },
+					items: [
+						{
+							label: 'Privacy', slug: 'rusty-baron/privacy',
+							translations: { fr: 'Confidentialité', de: 'Datenschutz', es: 'Privacidad', it: 'Privacy', pt: 'Privacidade', ja: 'プライバシー', 'zh-CN': '隐私' },
+						},
+					],
+				},
 				// Future products get their own group here, for example:
 				// { label: 'Media Server', items: [{ autogenerate: { directory: 'media-server' } }] },
 			],
