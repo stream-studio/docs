@@ -95,6 +95,15 @@ export default defineConfig({
 						},
 					],
 				},
+				{
+					label: 'Tailbrush',
+					items: [
+						{
+							label: 'Privacy', slug: 'tailbrush/privacy',
+							translations: { fr: 'Confidentialité', de: 'Datenschutz', es: 'Privacidad', it: 'Privacy', pt: 'Privacidade', ja: 'プライバシー', 'zh-CN': '隐私' },
+						},
+					],
+				},
 				// Future products get their own group here, for example:
 				// { label: 'Media Server', items: [{ autogenerate: { directory: 'media-server' } }] },
 			],
