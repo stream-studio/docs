@@ -95,6 +95,15 @@ export default defineConfig({
 						},
 					],
 				},
+				{
+					label: 'Garde ton sérieux !',
+					items: [
+						{
+							label: 'Privacy', slug: 'garde-ton-serieux/privacy',
+							translations: { fr: 'Confidentialité', de: 'Datenschutz', es: 'Privacidad', it: 'Privacy', pt: 'Privacidade', ja: 'プライバシー', 'zh-CN': '隐私' },
+						},
+					],
+				},
 				// Future products get their own group here, for example:
 				// { label: 'Media Server', items: [{ autogenerate: { directory: 'media-server' } }] },
 			],
