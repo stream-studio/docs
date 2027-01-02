@@ -5,6 +5,10 @@ description: Add your iPhone as an NDI® input in vMix, Wirecast or TriCaster.
 
 vMix, Wirecast and TriCaster support NDI® out of the box: there is **nothing to install**. Your iPhone appears as an NDI source on the network.
 
+:::tip[Step-by-step tutorial]
+Screenshots, animations and troubleshooting for vMix: [Tutorial: NDI Camera in vMix](/en/ndi-camera/tutorial-vmix/).
+:::
+
 ## Before you start
 
 - The iPhone and the computer are on the **same network**. NDI needs a fast connection: 5 GHz Wi-Fi or a USB-C Ethernet adapter. See [Network](/en/ndi-camera/network/).

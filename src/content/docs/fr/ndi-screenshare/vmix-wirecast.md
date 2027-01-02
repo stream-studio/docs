@@ -5,6 +5,10 @@ description: Ajoutez votre téléphone comme entrée NDI® dans vMix ou Wirecast
 
 vMix et Wirecast reçoivent le NDI® d'origine : **rien à installer** sur l'ordinateur. Votre téléphone apparaît comme une source NDI sur le réseau.
 
+:::tip[Tuto pas à pas]
+Captures, animations et dépannage : [Tuto : partager l'écran du téléphone dans vMix](/fr/ndi-screenshare/tutorial-vmix/).
+:::
+
 ## Avant de commencer
 
 - Le téléphone et l'ordinateur sont sur le **même réseau** (même Wi-Fi ; l'ordinateur peut être relié par câble à la même box ou au même routeur).

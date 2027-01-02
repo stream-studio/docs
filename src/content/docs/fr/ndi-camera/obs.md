@@ -53,6 +53,11 @@ Dans OBS, la page n'affiche **aucun texte** par-dessus votre image (pas de messa
 
 ## Vous préférez NDI® ?
 
+:::tip[Tuto pas à pas]
+Captures, animations et dépannage pour NDI dans OBS : [Tuto : NDI Camera dans OBS Studio](/fr/ndi-camera/tutorial-obs/).
+:::
+
+
 NDI est un standard professionnel de vidéo sur réseau. Dans OBS, il demande un peu plus de préparation.
 
 **Avantages**
