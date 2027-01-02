@@ -1,0 +1,35 @@
+{
+  "_todo": "Replace the example coordinates (relative 0-1) with the real positions; see media list: Cadres ① et ② sur les 2 options. Noter dans la légende : à cocher seulement si besoin.",
+  "units": "relative",
+  "color": "#FF3B30",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        0.3,
+        0.3,
+        0.4,
+        0.12
+      ]
+    },
+    {
+      "type": "badge",
+      "at": [
+        0.3,
+        0.3
+      ],
+      "n": 1
+    },
+    {
+      "type": "arrow",
+      "from": [
+        0.85,
+        0.75
+      ],
+      "to": [
+        0.72,
+        0.44
+      ]
+    }
+  ]
+}

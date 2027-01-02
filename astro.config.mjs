@@ -40,6 +40,8 @@ export default defineConfig({
 							label: 'Connect your software',
 							translations: { fr: 'Connecter votre logiciel', de: 'Software verbinden', es: 'Conectar tu software', it: 'Collega il tuo software', pt: 'Conectar seu software', ja: 'ソフトウェアに接続', 'zh-CN': '连接你的软件' },
 							items: [
+								'ndi-camera/tutorial-obs',
+								'ndi-camera/tutorial-vmix',
 								'ndi-camera/obs',
 								'ndi-camera/vmix-wirecast-tricaster',
 								'ndi-camera/zoom-teams-meet',
@@ -76,6 +78,8 @@ export default defineConfig({
 							label: 'Connect your software',
 							translations: { fr: 'Connecter votre logiciel', de: 'Software verbinden', es: 'Conectar tu software', it: 'Collega il tuo software', pt: 'Conectar seu software', ja: 'ソフトウェアに接続', 'zh-CN': '连接你的软件' },
 							items: [
+								'ndi-screenshare/tutorial-obs',
+								'ndi-screenshare/tutorial-vmix',
 								'ndi-screenshare/obs',
 								'ndi-screenshare/vmix-wirecast',
 								'ndi-screenshare/web-viewer',

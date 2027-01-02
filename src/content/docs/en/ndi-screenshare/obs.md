@@ -11,6 +11,10 @@ Phone (ScreenShare)  ──Wi-Fi──▶  Router  ──Wi-Fi or cable──▶
 
 On Android, you can also skip NDI and use the [Web Viewer](/en/ndi-screenshare/web-viewer/) link in a Browser source (see below).
 
+:::tip[Step-by-step tutorial]
+Screenshots, animations and troubleshooting: [Tutorial: share your phone screen in OBS Studio](/en/ndi-screenshare/tutorial-obs/).
+:::
+
 ## 1. Install DistroAV and the NDI Runtime
 
 1. Follow the [DistroAV installation guide](https://github.com/DistroAV/DistroAV/wiki/1.-Installation) for your system (Windows, macOS or Linux). It installs the plugin and tells you how to get the **NDI Runtime**.

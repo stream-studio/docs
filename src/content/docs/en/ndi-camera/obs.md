@@ -53,6 +53,11 @@ Next to the link in the app, tap the copy icon, or the share icon to send it by 
 
 ## You prefer NDI®?
 
+:::tip[Step-by-step tutorial]
+Screenshots, animations and troubleshooting for NDI in OBS: [Tutorial: NDI Camera in OBS Studio](/en/ndi-camera/tutorial-obs/).
+:::
+
+
 NDI is a professional video-over-network standard. In OBS it needs a little more setup.
 
 **Pros**
